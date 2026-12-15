@@ -1,0 +1,97 @@
+{
+  "kind": "synthetic",
+  "cutoff": "2025-06-30",
+  "offer": "Weekly research briefs",
+  "beneficiary": "Small retailers choosing next week’s inventory",
+  "opening_cash_cents": 250000,
+  "reserve_cents": 50000,
+  "weekly_fixed_cents": 19000,
+  "weekly_owner_pay_cents": 25000,
+  "weekly_review_minutes": 280,
+  "weekly_demand": 10,
+  "weekly_authorized_units": 10,
+  "demand_anchor": 100,
+  "inputs_anchor": 100,
+  "direct_unit_cents": 2000,
+  "commitments": [
+    {
+      "week": 1,
+      "receipts_cents": 22000,
+      "payments_cents": 4000
+    },
+    {
+      "week": 6,
+      "receipts_cents": 0,
+      "payments_cents": 12000
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Local only",
+      "assumption": "Use existing equipment and review each delivery locally.",
+      "price_cents": 12000,
+      "demand_bps": 10000,
+      "cost_bps": 10000,
+      "review_minutes": 35,
+      "machine_units": 5,
+      "metered_unit_cents": 0,
+      "weekly_metered_cap_cents": 0,
+      "collection_weeks": 2,
+      "setup_cents": 0
+    },
+    {
+      "name": "Capped service",
+      "assumption": "Buy up to seven deliveries a week at $8 each. Hold demand and review time steady.",
+      "price_cents": 12000,
+      "demand_bps": 10000,
+      "cost_bps": 10000,
+      "review_minutes": 35,
+      "machine_units": 15,
+      "metered_unit_cents": 800,
+      "weekly_metered_cap_cents": 5600,
+      "collection_weeks": 2,
+      "setup_cents": 15000
+    },
+    {
+      "name": "Higher cap",
+      "assumption": "Raise only the metered ceiling to $120 a week. Review time stays fixed.",
+      "price_cents": 12000,
+      "demand_bps": 10000,
+      "cost_bps": 10000,
+      "review_minutes": 35,
+      "machine_units": 15,
+      "metered_unit_cents": 800,
+      "weekly_metered_cap_cents": 12000,
+      "collection_weeks": 2,
+      "setup_cents": 15000
+    },
+    {
+      "name": "Slow collections",
+      "assumption": "Test 30% weaker demand, 20% higher inputs and a four-week wait for cash.",
+      "price_cents": 12000,
+      "demand_bps": 7000,
+      "cost_bps": 12000,
+      "review_minutes": 35,
+      "machine_units": 15,
+      "metered_unit_cents": 800,
+      "weekly_metered_cap_cents": 5600,
+      "collection_weeks": 4,
+      "setup_cents": 15000
+    }
+  ],
+  "observations": [
+    {"series": "demand", "period": "2025-01-01", "available_on": "2025-01-15", "value": 95, "unit": "index", "source": "synthetic"},
+    {"series": "demand", "period": "2025-02-01", "available_on": "2025-02-15", "value": 98, "unit": "index", "source": "synthetic"},
+    {"series": "demand", "period": "2025-03-01", "available_on": "2025-03-15", "value": 101, "unit": "index", "source": "synthetic"},
+    {"series": "demand", "period": "2025-04-01", "available_on": "2025-04-15", "value": 99, "unit": "index", "source": "synthetic"},
+    {"series": "demand", "period": "2025-05-01", "available_on": "2025-05-15", "value": 103, "unit": "index", "source": "synthetic"},
+    {"series": "demand", "period": "2025-06-01", "available_on": "2025-06-15", "value": 105, "unit": "index", "source": "synthetic"},
+    {"series": "inputs", "period": "2025-01-01", "available_on": "2025-01-15", "value": 100, "unit": "index", "source": "synthetic"},
+    {"series": "inputs", "period": "2025-02-01", "available_on": "2025-02-15", "value": 102, "unit": "index", "source": "synthetic"},
+    {"series": "inputs", "period": "2025-03-01", "available_on": "2025-03-15", "value": 101, "unit": "index", "source": "synthetic"},
+    {"series": "inputs", "period": "2025-04-01", "available_on": "2025-04-15", "value": 103, "unit": "index", "source": "synthetic"},
+    {"series": "inputs", "period": "2025-05-01", "available_on": "2025-05-15", "value": 104, "unit": "index", "source": "synthetic"},
+    {"series": "inputs", "period": "2025-06-01", "available_on": "2025-06-15", "value": 105, "unit": "index", "source": "synthetic"},
+    {"series": "demand", "period": "2025-06-01", "available_on": "2025-07-15", "value": 120, "unit": "index", "source": "synthetic"}
+  ]
+}

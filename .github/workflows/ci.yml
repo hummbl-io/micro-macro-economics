@@ -54,3 +54,6 @@ jobs:
                       sys.exit(f"{md}: broken relative link -> {target}")
           print("All required documents and Markdown links verified.")
           PY
+
+      - name: Test optional Quant extension
+        run: python3 -B -m unittest discover -s tests -v
