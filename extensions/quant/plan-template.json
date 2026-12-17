@@ -1,0 +1,50 @@
+{
+  "kind": "planning",
+  "cutoff": null,
+  "offer": null,
+  "beneficiary": null,
+  "opening_cash_cents": null,
+  "reserve_cents": null,
+  "weekly_fixed_cents": null,
+  "weekly_owner_pay_cents": null,
+  "weekly_review_minutes": null,
+  "weekly_demand": null,
+  "weekly_authorized_units": null,
+  "demand_anchor": null,
+  "inputs_anchor": null,
+  "direct_unit_cents": null,
+  "commitments": [],
+  "scenarios": [
+    {
+      "name": "Baseline",
+      "assumption": null,
+      "price_cents": null,
+      "demand_bps": 10000,
+      "cost_bps": 10000,
+      "review_minutes": null,
+      "machine_units": null,
+      "metered_unit_cents": null,
+      "weekly_metered_cap_cents": null,
+      "collection_weeks": null,
+      "setup_cents": null
+    }
+  ],
+  "observations": [
+    {
+      "series": "demand",
+      "period": null,
+      "available_on": null,
+      "value": null,
+      "unit": "index",
+      "source": null
+    },
+    {
+      "series": "inputs",
+      "period": null,
+      "available_on": null,
+      "value": null,
+      "unit": "index",
+      "source": null
+    }
+  ]
+}

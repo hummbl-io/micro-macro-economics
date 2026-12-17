@@ -7,6 +7,10 @@ prediction engine. It's a set of templates and a methodology that forces you
 to look at any given thing from both the individual-actor level (micro) and
 the system-level (macro), then identify where the leverage actually is.
 
+For a numerical check, the optional [Quant extension](extensions/quant/README.md)
+compares 13 weeks of cash, demand and capacity under explicit assumptions.
+Run the offline example with Python 3.11 or newer.
+
 ## Why
 
 Most economic analysis defaults to one level. Business strategy leans micro
